@@ -14,4 +14,5 @@ USER www
 
 ENTRYPOINT [ "python3" ]
 
-CMD [ "app1.py" ]
+# Второй сервис запускает свой файл приложения.
+CMD [ "app2.py" ]

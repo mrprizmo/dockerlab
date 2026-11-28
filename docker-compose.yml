@@ -1,4 +1,4 @@
-version: '3'
+# Современный Compose использует формат без устаревшего поля version.
 services:
   app1:
     build: ./app1
@@ -13,7 +13,8 @@ services:
   nginx:
     build: ./nginx
     ports:
-    - "445:445"
+      # HTTPS доступен локально на том же порту 443, который слушает nginx.
+      - "127.0.0.1:443:443"
     depends_on:
       - app1
       - app2
